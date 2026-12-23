@@ -26,3 +26,6 @@ Commit 6bb9e2bb18d638f3a857030149d753d0c6205c3b. Four-channel volume/pan, smooth
 
 ## 006c — partial
 Commit 05a7bcc33d64461e03f73018dfcf277964d43614. Guitar waveshaper drive, shared convolution room with wet control. Eight executed DSP-array assertions passed. Full script startup and all 12 instrument/hit paths executed with mocked DOM and Web Audio nodes: 23 source starts, 23 scheduled stops, 73 connections, 25 DOM IDs. This is mocked graph execution, not actual audio rendering. Real listening, performance, presets and mixer persistence remain pending.
+
+## 006d — implementation, conditional QA
+Commit 93e1667ce601ff220a4e35ff483b946a13cf50ee. Local mixer persistence (gain, pan, room, guitar tone), three presets, RMS-derived velocity for recorded notes and drum hits. 14 executed assertions passed for normalization, preset selection, velocity mapping and JSON roundtrip. Inline JS syntax passed. Browser storage and actual sound/load not verified; no personal audio used or published in this independent change. Next 007 chord/variation implementation; retain deferred device QA.
