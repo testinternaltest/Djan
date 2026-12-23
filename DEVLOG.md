@@ -17,3 +17,6 @@ Commit 0e56e89bcfd5bc8ecdb58a44551e43790472a156. Apply selected/estimated key ac
 
 ## 005.3b — implementation complete, conditional acceptance
 Commits ad09e69a94905e3c3922ec2f0a4813296ada1a0a and e222a70d9cff83d0e7f5b3bf85f1257cbf853d29. Note pitch/start/duration/add/delete, loop-bound validation, undo restores key and tracks and persists resulting state, manual notes without recordings saved, drum mode restored. 12 executed note-edit assertions passed. Full inline script executed with mocked DOM (22 IDs), canvas and IndexedDB open stub; startup passed. Initial mock incorrectly omitted single-quoted IDs, corrected harness and reran. Real browser, IndexedDB transactions and audio not verified. Undo history itself remains in memory. 005.3 implementation ready for 006, conditional on deferred device QA; no claim of full runtime acceptance.
+
+## 006a — partial
+Commit 2b64cf069d44ed120d9220a75a3631f72c4cb67c. Layered guitar/bass/piano synthesis, harmonic ratios, instrument lowpass and amplitude envelopes, clean/drive guitar tone selector (drive is brighter oscillator layering, not distortion yet), velocity input with default. Six tone-spec assertions passed; script parses. Audio rendering/listening and runtime not tested. Drums unchanged. Next mixer, actual distortion and shared effects.
