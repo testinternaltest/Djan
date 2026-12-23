@@ -8,3 +8,6 @@ Commit d290266a90c373e85b955768dd4941f3287a63b4. User authorized deferring micro
 
 ## 005.2b — partial
 Commit e20a05af1b71e6d3d2880dbf35d95bd548c9a4ff. Nine-piece kit, manual hit reassignment with local persistence, differentiated oscillator/noise synthesis. 11 executed unit checks passed (nine valid instruments, two invalid edits); JS syntax passed. Browser/audio playback not verified. Automatic classifier remains three-class; full kit can be assigned manually. Next implement feature-based classifier, then proceed to 005.3 without waiting for live microphone QA.
+
+## 005.2c — partial
+Commit b3cd8126a70076e5994d38a01d981671c689ec23. Nine-class heuristic using pitch confidence, zero-crossing rate and decay. Nine synthetic feature-vector fixtures passed; JS syntax passed. These are rule tests, not audio recognition accuracy. Real recordings and browser runtime not tested. Thresholds provisional. Next 005.3 harmony editor; retain manual correction.
