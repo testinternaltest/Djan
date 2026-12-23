@@ -5,3 +5,6 @@ Commit 90940fb5180b92a4673e4ceb724787de77b3c0f1. Locked track/tempo/loop control
 
 ## 005.2a — partial
 Commit d290266a90c373e85b955768dd4941f3287a63b4. User authorized deferring microphone and sync QA for 005.1. Added optional Direct/Assist selector; Assist preserves detected hits and adds kick on beats 1/3 and bass onsets, snare on 2/4, eighth-note hats. Six executed synthetic assertions passed: original hit preserved, bass kick added, loop bounds, no exact duplicates, empty input stays empty, input not mutated. Fixture produced 14 events. JS syntax passes. No browser or real audio test performed. Existing three-class detector unchanged; full kit, manual editing and persistence of mode remain pending. Next: expand classifier and drum sounds.
+
+## 005.2b — partial
+Commit e20a05af1b71e6d3d2880dbf35d95bd548c9a4ff. Nine-piece kit, manual hit reassignment with local persistence, differentiated oscillator/noise synthesis. 11 executed unit checks passed (nine valid instruments, two invalid edits); JS syntax passed. Browser/audio playback not verified. Automatic classifier remains three-class; full kit can be assigned manually. Next implement feature-based classifier, then proceed to 005.3 without waiting for live microphone QA.
