@@ -32,3 +32,6 @@ Commit 93e1667ce601ff220a4e35ff483b946a13cf50ee. Local mixer persistence (gain, 
 
 ## 007a — partial
 Commit c75c12f33519cac001604f25404d6941370ea7fb. Diatonic triads in major/minor, three selectable progressions, generated piano chords replace previous generated chords while retaining manual notes, existing undo and local persistence path. Nine executed assertions passed (C major/minor pitches, dominant, event count, bounds, timing, invalid inputs); syntax passed. Browser integration and listening not verified. Equal-duration chords, no inversions or rhythmic variations yet. No personal audio needed or published. Next 007b variations and voicing.
+
+## 007b — partial
+Commit d2363c99536af3dc5f0860d00b5e5b0a6b95be01. Smooth minimum-motion triad voicing within MIDI 40–76, root-position option, hold/arpeggio/pulse rhythms. Ten executed synthetic note-event assertions passed, including pitch classes, reduced movement, event counts, timing bounds and input preservation. Inline script syntax passed; browser integration, listening and persistence of selector choices unverified. No personal audio used. Next 008 local command parser and explicit on-device recognition capability check.
