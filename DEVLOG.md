@@ -14,3 +14,6 @@ Commit b3cd8126a70076e5994d38a01d981671c689ec23. Nine-class heuristic using pitc
 
 ## 005.3a — partial
 Commit 0e56e89bcfd5bc8ecdb58a44551e43790472a156. Apply selected/estimated key across melodic tracks, preserve drums, manual MIDI pitch editor, persist edits for existing takes and restore last key. Eight executed unit assertions passed: three melodic corrections, drum preservation, input immutability, timing preservation, zero and half strength. JS syntax passed. Browser and IndexedDB integration unverified; note timing/duration editor and persistent undo pending. Next 005.3b.
+
+## 005.3b — implementation complete, conditional acceptance
+Commits ad09e69a94905e3c3922ec2f0a4813296ada1a0a and e222a70d9cff83d0e7f5b3bf85f1257cbf853d29. Note pitch/start/duration/add/delete, loop-bound validation, undo restores key and tracks and persists resulting state, manual notes without recordings saved, drum mode restored. 12 executed note-edit assertions passed. Full inline script executed with mocked DOM (22 IDs), canvas and IndexedDB open stub; startup passed. Initial mock incorrectly omitted single-quoted IDs, corrected harness and reran. Real browser, IndexedDB transactions and audio not verified. Undo history itself remains in memory. 005.3 implementation ready for 006, conditional on deferred device QA; no claim of full runtime acceptance.
