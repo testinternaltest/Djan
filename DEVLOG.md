@@ -23,3 +23,6 @@ Commit 2b64cf069d44ed120d9220a75a3631f72c4cb67c. Layered guitar/bass/piano synth
 
 ## 006b — partial
 Commit 6bb9e2bb18d638f3a857030149d753d0c6205c3b. Four-channel volume/pan, smoothed parameter updates, master compressor, melodic and drum signal routing. Six executed parameter-clamp assertions passed; JS syntax passed. Audio graph runtime, listening, persistence and load not verified. Next effects and runtime graph tests.
+
+## 006c — partial
+Commit 05a7bcc33d64461e03f73018dfcf277964d43614. Guitar waveshaper drive, shared convolution room with wet control. Eight executed DSP-array assertions passed. Full script startup and all 12 instrument/hit paths executed with mocked DOM and Web Audio nodes: 23 source starts, 23 scheduled stops, 73 connections, 25 DOM IDs. This is mocked graph execution, not actual audio rendering. Real listening, performance, presets and mixer persistence remain pending.
