@@ -11,3 +11,6 @@ Commit e20a05af1b71e6d3d2880dbf35d95bd548c9a4ff. Nine-piece kit, manual hit reas
 
 ## 005.2c — partial
 Commit b3cd8126a70076e5994d38a01d981671c689ec23. Nine-class heuristic using pitch confidence, zero-crossing rate and decay. Nine synthetic feature-vector fixtures passed; JS syntax passed. These are rule tests, not audio recognition accuracy. Real recordings and browser runtime not tested. Thresholds provisional. Next 005.3 harmony editor; retain manual correction.
+
+## 005.3a — partial
+Commit 0e56e89bcfd5bc8ecdb58a44551e43790472a156. Apply selected/estimated key across melodic tracks, preserve drums, manual MIDI pitch editor, persist edits for existing takes and restore last key. Eight executed unit assertions passed: three melodic corrections, drum preservation, input immutability, timing preservation, zero and half strength. JS syntax passed. Browser and IndexedDB integration unverified; note timing/duration editor and persistent undo pending. Next 005.3b.
