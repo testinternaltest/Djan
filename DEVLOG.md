@@ -20,3 +20,6 @@ Commits ad09e69a94905e3c3922ec2f0a4813296ada1a0a and e222a70d9cff83d0e7f5b3bf85f
 
 ## 006a — partial
 Commit 2b64cf069d44ed120d9220a75a3631f72c4cb67c. Layered guitar/bass/piano synthesis, harmonic ratios, instrument lowpass and amplitude envelopes, clean/drive guitar tone selector (drive is brighter oscillator layering, not distortion yet), velocity input with default. Six tone-spec assertions passed; script parses. Audio rendering/listening and runtime not tested. Drums unchanged. Next mixer, actual distortion and shared effects.
+
+## 006b — partial
+Commit 6bb9e2bb18d638f3a857030149d753d0c6205c3b. Four-channel volume/pan, smoothed parameter updates, master compressor, melodic and drum signal routing. Six executed parameter-clamp assertions passed; JS syntax passed. Audio graph runtime, listening, persistence and load not verified. Next effects and runtime graph tests.
