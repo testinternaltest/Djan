@@ -29,3 +29,6 @@ Commit 05a7bcc33d64461e03f73018dfcf277964d43614. Guitar waveshaper drive, shared
 
 ## 006d — implementation, conditional QA
 Commit 93e1667ce601ff220a4e35ff483b946a13cf50ee. Local mixer persistence (gain, pan, room, guitar tone), three presets, RMS-derived velocity for recorded notes and drum hits. 14 executed assertions passed for normalization, preset selection, velocity mapping and JSON roundtrip. Inline JS syntax passed. Browser storage and actual sound/load not verified; no personal audio used or published in this independent change. Next 007 chord/variation implementation; retain deferred device QA.
+
+## 007a — partial
+Commit c75c12f33519cac001604f25404d6941370ea7fb. Diatonic triads in major/minor, three selectable progressions, generated piano chords replace previous generated chords while retaining manual notes, existing undo and local persistence path. Nine executed assertions passed (C major/minor pitches, dominant, event count, bounds, timing, invalid inputs); syntax passed. Browser integration and listening not verified. Equal-duration chords, no inversions or rhythmic variations yet. No personal audio needed or published. Next 007b variations and voicing.
