@@ -41,3 +41,7 @@ Commit 813283de97f0d50ca7c8878713f75bb33a8ed685. Exact RU/EN command parser, tex
 
 ## 009a — partial
 Commit 4bbe75907c38a325b90cefae324bf85f39e035ba. Optional song playback with editable A/B/C order (1–16 loops), A sparse drums, B full band, C no guitar; source notes unchanged, recording bypasses arrangement, local order persistence. Ten executed synthetic assertions passed for validation, wraparound, filtering and source preservation; inline JS parses. Actual browser scheduling, storage and audio not verified. No personal audio needed or published. Sections currently share source loop and differ by instrumentation, not independent clips. Next Jam and final QA.
+
+
+## 009b — partial
+Commit 4fc07c7ab0b3186fef6d2eff9c0888662e703643. Optional local Jam playback fills empty instrument tracks using melodic motif, estimated/selected scale, bass activity, style and energy. Rock/groove/ambient rules, source tracks unchanged, bypass during recording, cached accompaniment per playback. Ten executed synthetic assertions passed: source immutability, preservation, bass/drum/piano generation, ambient drum omission, bounds, finite pitches, empty input, energy-dependent density. Inline script parses. No actual browser/audio test or personal audio comparison performed. Jam currently fills empty tracks only, not expressive reinterpretation of existing tracks; generated notes are playback-only. User reported live test working in 009a; precise sync and pitch accuracy not independently measured. Next 009c integration QA and remaining Jam limitations.
