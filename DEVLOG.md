@@ -53,3 +53,7 @@ Commit 0d85e221ae4f35516b6e6c3b443f0ce2787b1dd1. Clear-track action now stops pl
 
 ## 009c.2 — adaptive dynamics
 Commit dc9f1796f589e09eb16fa55f6f2f17bc42c6054c. Retain raw RMS peaks during segmentation, normalize per take with a .2 reference floor and .95 ceiling before correction. Seven executed assertions on equivalent normalization function: monotonicity (2), ceiling, immutability, empty input, invalid input, quiet input. Synthetic only; no browser runtime or real audio comparison in this cycle. Existing stored notes unchanged. Next integration QA and expressive Jam.
+
+
+## 009c.3 — expressive Jam, partial
+Commit 0e2abce9ae18a2f29b890ed3594dd77bf430b69a. Existing melodic performers add scale-snapped responses in gaps at energy >= .55; rock uses fifth, groove third, bass repeats, ambient only piano. Original events preserved. Seven executed assertions on extracted production functions passed: source immutability, high-energy additions, low-energy preservation, ambient guitar preservation, loop bounds, no overlap with original notes, original event preservation. Full inline script parses. Synthetic fixture only; no real audio or browser QA. Generated responses may overlap each other for polyphonic sources; shared chord map and section variations remain pending. No personal audio used or published.
