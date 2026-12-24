@@ -49,3 +49,7 @@ Commit 4fc07c7ab0b3186fef6d2eff9c0888662e703643. Optional local Jam playback fil
 
 ## 009c.1 — persistence fix
 Commit 0d85e221ae4f35516b6e6c3b443f0ce2787b1dd1. Clear-track action now stops playback, invalidates Jam cache and persists an empty previously saved track; blocked during pending save. Five source-level checks passed (handler replacement, old handler absent, existing empty-track persistence path, commit call, cache invalidation). No runtime assertions executed in this cycle; browser/IndexedDB regression still required. No personal audio used. Next integration QA and expressive Jam.
+
+
+## 009c.2 — adaptive dynamics
+Commit dc9f1796f589e09eb16fa55f6f2f17bc42c6054c. Retain raw RMS peaks during segmentation, normalize per take with a .2 reference floor and .95 ceiling before correction. Seven executed assertions on equivalent normalization function: monotonicity (2), ceiling, immutability, empty input, invalid input, quiet input. Synthetic only; no browser runtime or real audio comparison in this cycle. Existing stored notes unchanged. Next integration QA and expressive Jam.
