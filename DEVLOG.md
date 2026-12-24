@@ -57,3 +57,7 @@ Commit dc9f1796f589e09eb16fa55f6f2f17bc42c6054c. Retain raw RMS peaks during seg
 
 ## 009c.3 — expressive Jam, partial
 Commit 0e2abce9ae18a2f29b890ed3594dd77bf430b69a. Existing melodic performers add scale-snapped responses in gaps at energy >= .55; rock uses fifth, groove third, bass repeats, ambient only piano. Original events preserved. Seven executed assertions on extracted production functions passed: source immutability, high-energy additions, low-energy preservation, ambient guitar preservation, loop bounds, no overlap with original notes, original event preservation. Full inline script parses. Synthetic fixture only; no real audio or browser QA. Generated responses may overlap each other for polyphonic sources; shared chord map and section variations remain pending. No personal audio used or published.
+
+
+## 009c.4 — Jam response collision fix
+Commit 66a2846fae3f70053ce1e2b8b7a9cc161a9c507b. Gap checks now include previously generated responses; first response wins per occupied slot, preserving recorded polyphony. Seven executed assertions on extracted production jamParts with identity pitch-snap stub and synthetic polyphonic fixture passed: immutability, two responses, bounds, original collision avoidance, generated collision avoidance, original preservation, low-energy preservation. Inline script parses. No browser/audio QA or personal audio used. Shared chord map remains next; deferred microphone/sync unchanged.
