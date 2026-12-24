@@ -35,3 +35,6 @@ Commit c75c12f33519cac001604f25404d6941370ea7fb. Diatonic triads in major/minor,
 
 ## 007b — partial
 Commit d2363c99536af3dc5f0860d00b5e5b0a6b95be01. Smooth minimum-motion triad voicing within MIDI 40–76, root-position option, hold/arpeggio/pulse rhythms. Ten executed synthetic note-event assertions passed, including pitch classes, reduced movement, event counts, timing bounds and input preservation. Inline script syntax passed; browser integration, listening and persistence of selector choices unverified. No personal audio used. Next 008 local command parser and explicit on-device recognition capability check.
+
+## 008a — partial
+Commit 813283de97f0d50ca7c8878713f75bb33a8ed685. Exact RU/EN command parser, text fallback, explicit RUN confirmation, local-only SpeechRecognition capability and language pack controls, no remote fallback. 19 executed assertions passed including mocked capability rejection and local flag. Syntax passed. Real browser speech, pack installation, microphone and command UI not verified. No personal audio used. Next 009 sections/Jam; retain deferred device QA.
