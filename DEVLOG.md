@@ -61,3 +61,7 @@ Commit 0e2abce9ae18a2f29b890ed3594dd77bf430b69a. Existing melodic performers add
 
 ## 009c.4 — Jam response collision fix
 Commit 66a2846fae3f70053ce1e2b8b7a9cc161a9c507b. Gap checks now include previously generated responses; first response wins per occupied slot, preserving recorded polyphony. Seven executed assertions on extracted production jamParts with identity pitch-snap stub and synthetic polyphonic fixture passed: immutability, two responses, bounds, original collision avoidance, generated collision avoidance, original preservation, low-energy preservation. Inline script parses. No browser/audio QA or personal audio used. Shared chord map remains next; deferred microphone/sync unchanged.
+
+
+## 009c.5 — shared Jam harmony
+Commit 340fd809c919afc126c3dde89a8d992f31003281. Bar-level diatonic triad scoring from original melodic tracks, duration-weighted with bass double weight and small root preference; bass, piano, guitar and gap responses share the inferred chord. Eight executed assertions on extracted production functions passed (two-bar C/F fixture, bass root, piano/response chord membership, immutability, bounds); full inline script parses. Synthetic notes only, no audio comparison or browser runtime. Empty bars default to tonic; scoring weights provisional. Deferred mic/sync unchanged. No personal audio used. Next integration QA and instrument upgrade.
