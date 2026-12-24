@@ -45,3 +45,7 @@ Commit 4bbe75907c38a325b90cefae324bf85f39e035ba. Optional song playback with edi
 
 ## 009b — partial
 Commit 4fc07c7ab0b3186fef6d2eff9c0888662e703643. Optional local Jam playback fills empty instrument tracks using melodic motif, estimated/selected scale, bass activity, style and energy. Rock/groove/ambient rules, source tracks unchanged, bypass during recording, cached accompaniment per playback. Ten executed synthetic assertions passed: source immutability, preservation, bass/drum/piano generation, ambient drum omission, bounds, finite pitches, empty input, energy-dependent density. Inline script parses. No actual browser/audio test or personal audio comparison performed. Jam currently fills empty tracks only, not expressive reinterpretation of existing tracks; generated notes are playback-only. User reported live test working in 009a; precise sync and pitch accuracy not independently measured. Next 009c integration QA and remaining Jam limitations.
+
+
+## 009c.1 — persistence fix
+Commit 0d85e221ae4f35516b6e6c3b443f0ce2787b1dd1. Clear-track action now stops playback, invalidates Jam cache and persists an empty previously saved track; blocked during pending save. Five source-level checks passed (handler replacement, old handler absent, existing empty-track persistence path, commit call, cache invalidation). No runtime assertions executed in this cycle; browser/IndexedDB regression still required. No personal audio used. Next integration QA and expressive Jam.
